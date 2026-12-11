@@ -46,8 +46,7 @@ The animated version of this diagram is in the document, not a screenshot of one
 | A · Source | Resource group, Windows VM, SQL Server 2025, the two databases, the migration login | ✅ Complete |
 | B · Migration | Primary Azure SQL server, firewall rule, DMS with a self-hosted runtime, offline migration, validation | ✅ Complete |
 | C · Disaster recovery | DR server in Australia East, geo-replica, measured lag, planned failover, write on the secondary, failback | ✅ Complete |
-| D · Failover Group | Designed and explained only | ⛔ Not built |
-| E · RPO/RTO | Not measured | ⛔ Not included |
+
 
 ## The 16 steps
 

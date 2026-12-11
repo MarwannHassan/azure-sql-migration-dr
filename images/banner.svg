@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Azure SQL Database Migration and Disaster Recovery: offline migration with Database Migration Service, then cross-region DR with Active Geo-Replication and a Failover Group">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070a10"/>
+      <stop offset="55%" stop-color="#0a1018"/>
+      <stop offset="100%" stop-color="#0b1524"/>
+    </linearGradient>
+    <linearGradient id="topline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0078d4" stop-opacity=".95"/>
+      <stop offset="45%" stop-color="#4cc2ff" stop-opacity=".75"/>
+      <stop offset="100%" stop-color="#50e6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#b7d4f0"/>
+    </linearGradient>
+    <linearGradient id="azuremark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#50e6ff"/>
+      <stop offset="55%" stop-color="#2b9fe8"/>
+      <stop offset="100%" stop-color="#0078d4"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7ea8ff" stroke-opacity=".06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="blobA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0078d4" stop-opacity=".40"/>
+      <stop offset="100%" stop-color="#0078d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#50e6ff" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#50e6ff" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4cc2ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <ellipse cx="120" cy="-30" rx="440" ry="300" fill="url(#blobA)"/>
+  <ellipse cx="1150" cy="330" rx="380" ry="240" fill="url(#blobB)"/>
+  <rect x="0" y="0" width="1280" height="3" fill="url(#topline)"/>
+
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+    <!-- azure mark + kicker -->
+    <g transform="translate(56 34) scale(1.0)">
+      <path d="M22.379 23.343a1.62 1.62 0 0 0 1.536-2.14v.002L17.35 1.76A1.62 1.62 0 0 0 15.816.657H8.184A1.62 1.62 0 0 0 6.65 1.76L.086 21.204a1.62 1.62 0 0 0 1.536 2.139h4.741a1.62 1.62 0 0 0 1.535-1.103l.977-2.892 4.947 3.675c.28.208.618.32.966.32m-3.084-12.531 3.624 10.739a.54.54 0 0 1-.51.713v-.001h-.03a.54.54 0 0 1-.322-.106l-9.287-6.9h4.853m6.313 7.006c.116-.326.13-.694.007-1.058L9.79 1.76a1.722 1.722 0 0 0-.007-.02h6.034a.54.54 0 0 1 .512.366l6.562 19.445a.54.54 0 0 1-.338.684" transform="scale(1.05)" fill="url(#azuremark)"/>
+    </g>
+    <text x="92" y="53" fill="#8fb4d6" font-size="12" letter-spacing="3.6" font-weight="600">MICROSOFT AZURE</text>
+    <text x="286" y="53" fill="#5d7f9e" font-size="12" letter-spacing="3.6" font-weight="500">PROJECT v1.4</text>
+
+    <!-- title -->
+    <text x="54" y="126" fill="url(#title)" font-size="45" font-weight="700" letter-spacing="-1.2">Azure SQL Database Migration</text>
+    <text x="54" y="174" fill="url(#title)" font-size="45" font-weight="700" letter-spacing="-1.2">&amp; Disaster Recovery</text>
+
+    <!-- subtitle -->
+    <text x="56" y="208" fill="#b9cbe2" font-size="15.5" font-weight="400">Offline migration with Database Migration Service, then cross-region</text>
+    <text x="56" y="230" fill="#b9cbe2" font-size="15.5" font-weight="400">DR proven with Active Geo-Replication and a Failover Group.</text>
+
+    <!-- chips -->
+    <g font-size="12.5" font-weight="500">
+      <rect x="56" y="252" width="112" height="30" rx="15" fill="#0078d4" fill-opacity=".16" stroke="#4cc2ff" stroke-opacity=".5"/>
+      <text x="74" y="272" fill="#bfe8ff">45 steps</text>
+      <rect x="178" y="252" width="146" height="30" rx="15" fill="#ffffff" fill-opacity=".04" stroke="#7ea8ff" stroke-opacity=".22"/>
+      <text x="196" y="272" fill="#c2d2e6">58 screenshots</text>
+      <rect x="334" y="252" width="196" height="30" rx="15" fill="#ffffff" fill-opacity=".04" stroke="#7ea8ff" stroke-opacity=".22"/>
+      <text x="352" y="272" fill="#c2d2e6">DMS · offline mode</text>
+    </g>
+
+    <!-- right: service stack -->
+    <g>
+      <!-- DMS -->
+      <svg x="900" y="34" width="30" height="30" viewBox="0 0 18 18" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="b01f2302-385e-4b49-a7e9-dac023c15293" x1="9" y1="11.84" x2="9" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.16" stop-color="#1380da" /><stop offset="0.53" stop-color="#3c91e5" /><stop offset="0.82" stop-color="#559cec" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient><linearGradient id="f7246c3f-62d1-41c6-a3d3-d69183d80ba0" x1="4.62" y1="13.54" x2="13.47" y2="13.54" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.06" stop-color="#37c5e3" /><stop offset="0.3" stop-color="#49ddf7" /><stop offset="0.45" stop-color="#50e6ff" /><stop offset="0.55" stop-color="#50e6ff" /><stop offset="0.7" stop-color="#49ddf7" /><stop offset="0.94" stop-color="#37c5e3" /><stop offset="1" stop-color="#32bedd" /></linearGradient></defs><title>Icon-databases-133</title><path d="M17.35,8.13a3.74,3.74,0,0,0-3.25-3.6A4.74,4.74,0,0,0,9.22,0,4.87,4.87,0,0,0,4.58,3.16,4.48,4.48,0,0,0,.65,7.47a4.54,4.54,0,0,0,4.7,4.37h8a1.2,1.2,0,0,0,.2,0A3.81,3.81,0,0,0,17.35,8.13Z" fill="url(#b01f2302-385e-4b49-a7e9-dac023c15293)" /><path d="M9.05,10.49c-2.45,0-4.43-.63-4.43-1.41v7.51c0,.77,2,1.4,4.37,1.41h.06c2.44,0,4.42-.63,4.42-1.41V9.08C13.47,9.86,11.49,10.49,9.05,10.49Z" fill="url(#f7246c3f-62d1-41c6-a3d3-d69183d80ba0)" /><path d="M13.47,9.08c0,.78-2,1.41-4.42,1.41S4.62,9.86,4.62,9.08s2-1.41,4.43-1.41,4.42.63,4.42,1.41" fill="#e8e8e8" /><path d="M12.44,9c0,.49-1.52.9-3.39.9s-3.4-.41-3.4-.9,1.52-.9,3.4-.9,3.39.4,3.39.9" fill="#50e6ff" /><path d="M9.05,9.18a9.13,9.13,0,0,0-2.69.34,9,9,0,0,0,2.69.35,9.09,9.09,0,0,0,2.69-.35A9.23,9.23,0,0,0,9.05,9.18Z" fill="#32bedd" /><path d="M6.29,5,8.88,2.38a.3.3,0,0,1,.43,0L11.9,5a.13.13,0,0,1-.1.23H10.21a.14.14,0,0,0-.14.14V8.58a.1.1,0,0,1-.11.11H8.22a.11.11,0,0,1-.11-.11V5.34A.13.13,0,0,0,8,5.2H6.38A.13.13,0,0,1,6.29,5Z" fill="#f2f2f2" /></svg>
+      <text x="938" y="47" fill="#dbe7f4" font-size="14" font-weight="600">Database Migration Service</text>
+      <text x="938" y="63" fill="#7f9bb5" font-size="11.5">offline migration · self-hosted IR</text>
+
+      <!-- primary -->
+      <rect x="880" y="86" width="344" height="66" rx="12" fill="#ffffff" fill-opacity=".035" stroke="#4cc2ff" stroke-opacity=".45"/>
+      <svg x="894" y="98" width="30" height="30" viewBox="0 0 18 18" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="ef16bf9d-a8b6-4181-b6cd-66fc5203f956" x1="2.59" y1="10.16" x2="15.41" y2="10.16" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.07" stop-color="#0060a9" /><stop offset="0.36" stop-color="#0071c8" /><stop offset="0.52" stop-color="#0078d4" /><stop offset="0.64" stop-color="#0074cd" /><stop offset="0.82" stop-color="#006abb" /><stop offset="1" stop-color="#005ba1" /></linearGradient><radialGradient id="bf3846c3-4d74-4743-ab9a-f334c248bd92" cx="9.36" cy="10.57" r="7.07" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f2f2f2" /><stop offset="0.58" stop-color="#eee" /><stop offset="1" stop-color="#e6e6e6" /></radialGradient></defs><title>Icon-databases-130</title><path d="M9,5.14c-3.54,0-6.41-1-6.41-2.32V15.18c0,1.27,2.82,2.3,6.32,2.32H9c3.54,0,6.41-1,6.41-2.32V2.82C15.41,4.11,12.54,5.14,9,5.14Z" fill="url(#ef16bf9d-a8b6-4181-b6cd-66fc5203f956)" /><path d="M15.41,2.82c0,1.29-2.87,2.32-6.41,2.32s-6.41-1-6.41-2.32S5.46.5,9,.5s6.41,1,6.41,2.32" fill="#e8e8e8" /><path d="M13.92,2.63c0,.82-2.21,1.48-4.92,1.48S4.08,3.45,4.08,2.63,6.29,1.16,9,1.16s4.92.66,4.92,1.47" fill="#50e6ff" /><path d="M9,3a11.55,11.55,0,0,0-3.89.57A11.42,11.42,0,0,0,9,4.11a11.15,11.15,0,0,0,3.89-.58A11.84,11.84,0,0,0,9,3Z" fill="#198ab3" /><path d="M12.9,11.4V8H12v4.13h2.46V11.4ZM5.76,9.73a1.83,1.83,0,0,1-.51-.31.44.44,0,0,1-.12-.32.34.34,0,0,1,.15-.3.68.68,0,0,1,.42-.12,1.62,1.62,0,0,1,1,.29V8.11a2.58,2.58,0,0,0-1-.16,1.64,1.64,0,0,0-1.09.34,1.08,1.08,0,0,0-.42.89c0,.51.32.91,1,1.21a2.88,2.88,0,0,1,.62.36.42.42,0,0,1,.15.32.38.38,0,0,1-.16.31.81.81,0,0,1-.45.11,1.66,1.66,0,0,1-1.09-.42V12a2.17,2.17,0,0,0,1.07.24,1.88,1.88,0,0,0,1.18-.33A1.08,1.08,0,0,0,6.84,11a1.05,1.05,0,0,0-.25-.7A2.42,2.42,0,0,0,5.76,9.73ZM11,11.32a2.34,2.34,0,0,0,.33-1.26A2.32,2.32,0,0,0,11,9a1.81,1.81,0,0,0-.7-.75,2,2,0,0,0-1-.26,2.11,2.11,0,0,0-1.08.27A1.86,1.86,0,0,0,7.49,9a2.46,2.46,0,0,0-.26,1.14,2.26,2.26,0,0,0,.24,1,1.76,1.76,0,0,0,.69.74,2.06,2.06,0,0,0,1,.3l.86,1h1.21L10,12.08A1.79,1.79,0,0,0,11,11.32ZM10,11.07a.94.94,0,0,1-.76.35.92.92,0,0,1-.76-.36,1.52,1.52,0,0,1-.29-1,1.53,1.53,0,0,1,.29-1,1,1,0,0,1,.78-.37.87.87,0,0,1,.75.37,1.62,1.62,0,0,1,.27,1A1.46,1.46,0,0,1,10,11.07Z" fill="url(#bf3846c3-4d74-4743-ab9a-f334c248bd92)" /></svg>
+      <text x="936" y="112" fill="#ffffff" font-size="14.5" font-weight="600">Azure SQL Database</text>
+      <text x="936" y="131" fill="#8fb4d6" font-size="12">Sweden Central · <tspan fill="#4cc2ff">Primary</tspan></text>
+
+      <!-- connector -->
+      <line x1="1052" y1="156" x2="1052" y2="188" stroke="#4cc2ff" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+      <text x="1066" y="178" fill="#7f9bb5" font-size="11">geo-replication</text>
+
+      <!-- secondary -->
+      <rect x="880" y="194" width="344" height="66" rx="12" fill="#ffffff" fill-opacity=".035" stroke="#7ea8ff" stroke-opacity=".3"/>
+      <svg x="894" y="206" width="30" height="30" viewBox="0 0 18 18" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="ef16bf9d-a8b6-4181-b6cd-66fc5203f956" x1="2.59" y1="10.16" x2="15.41" y2="10.16" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.07" stop-color="#0060a9" /><stop offset="0.36" stop-color="#0071c8" /><stop offset="0.52" stop-color="#0078d4" /><stop offset="0.64" stop-color="#0074cd" /><stop offset="0.82" stop-color="#006abb" /><stop offset="1" stop-color="#005ba1" /></linearGradient><radialGradient id="bf3846c3-4d74-4743-ab9a-f334c248bd92" cx="9.36" cy="10.57" r="7.07" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f2f2f2" /><stop offset="0.58" stop-color="#eee" /><stop offset="1" stop-color="#e6e6e6" /></radialGradient></defs><title>Icon-databases-130</title><path d="M9,5.14c-3.54,0-6.41-1-6.41-2.32V15.18c0,1.27,2.82,2.3,6.32,2.32H9c3.54,0,6.41-1,6.41-2.32V2.82C15.41,4.11,12.54,5.14,9,5.14Z" fill="url(#ef16bf9d-a8b6-4181-b6cd-66fc5203f956)" /><path d="M15.41,2.82c0,1.29-2.87,2.32-6.41,2.32s-6.41-1-6.41-2.32S5.46.5,9,.5s6.41,1,6.41,2.32" fill="#e8e8e8" /><path d="M13.92,2.63c0,.82-2.21,1.48-4.92,1.48S4.08,3.45,4.08,2.63,6.29,1.16,9,1.16s4.92.66,4.92,1.47" fill="#50e6ff" /><path d="M9,3a11.55,11.55,0,0,0-3.89.57A11.42,11.42,0,0,0,9,4.11a11.15,11.15,0,0,0,3.89-.58A11.84,11.84,0,0,0,9,3Z" fill="#198ab3" /><path d="M12.9,11.4V8H12v4.13h2.46V11.4ZM5.76,9.73a1.83,1.83,0,0,1-.51-.31.44.44,0,0,1-.12-.32.34.34,0,0,1,.15-.3.68.68,0,0,1,.42-.12,1.62,1.62,0,0,1,1,.29V8.11a2.58,2.58,0,0,0-1-.16,1.64,1.64,0,0,0-1.09.34,1.08,1.08,0,0,0-.42.89c0,.51.32.91,1,1.21a2.88,2.88,0,0,1,.62.36.42.42,0,0,1,.15.32.38.38,0,0,1-.16.31.81.81,0,0,1-.45.11,1.66,1.66,0,0,1-1.09-.42V12a2.17,2.17,0,0,0,1.07.24,1.88,1.88,0,0,0,1.18-.33A1.08,1.08,0,0,0,6.84,11a1.05,1.05,0,0,0-.25-.7A2.42,2.42,0,0,0,5.76,9.73ZM11,11.32a2.34,2.34,0,0,0,.33-1.26A2.32,2.32,0,0,0,11,9a1.81,1.81,0,0,0-.7-.75,2,2,0,0,0-1-.26,2.11,2.11,0,0,0-1.08.27A1.86,1.86,0,0,0,7.49,9a2.46,2.46,0,0,0-.26,1.14,2.26,2.26,0,0,0,.24,1,1.76,1.76,0,0,0,.69.74,2.06,2.06,0,0,0,1,.3l.86,1h1.21L10,12.08A1.79,1.79,0,0,0,11,11.32ZM10,11.07a.94.94,0,0,1-.76.35.92.92,0,0,1-.76-.36,1.52,1.52,0,0,1-.29-1,1.53,1.53,0,0,1,.29-1,1,1,0,0,1,.78-.37.87.87,0,0,1,.75.37,1.62,1.62,0,0,1,.27,1A1.46,1.46,0,0,1,10,11.07Z" fill="url(#bf3846c3-4d74-4743-ab9a-f334c248bd92)" /></svg>
+      <text x="936" y="220" fill="#ffffff" font-size="14.5" font-weight="600">Azure SQL Database</text>
+      <text x="936" y="239" fill="#8fb4d6" font-size="12">Australia East · <tspan fill="#9fb6cd">Secondary</tspan></text>
+
+      <!-- failover group band -->
+      <rect x="880" y="272" width="344" height="26" rx="13" fill="#0078d4" fill-opacity=".14" stroke="#4cc2ff" stroke-opacity=".35"/>
+      <text x="898" y="290" fill="#bfe8ff" font-size="11.5" font-weight="600">FAILOVER GROUP</text>
+      <text x="1016" y="290" fill="#8fb4d6" font-size="11.5">automatic failover</text>
+    </g>
+  </g>
+</svg>

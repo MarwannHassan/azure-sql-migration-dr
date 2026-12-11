@@ -14,7 +14,7 @@ Two SQL Server databases moved off a Windows VM into **Azure SQL Database** with
 
 Every step below was executed in the portal and captured. Nothing here is a plan.
 
-**Read it as a document:** open [`docs/index.html`](docs/index.html). One self-contained file, dark, with the architecture animated in code. No build, no dependencies. It also works as a GitHub Pages site (see below).
+**Read it as a document:** open [`the document`](https://marwannhassan.github.io/azure-sql-migration-dr/). One self-contained file, dark, with the architecture animated in code. No build, no dependencies. It also works as a GitHub Pages site (see below).
 
 ---
 
